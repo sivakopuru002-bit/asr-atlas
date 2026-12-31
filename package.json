@@ -1,0 +1,32 @@
+{
+  "name": "asr-atlas-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "import:data": "node scripts/importWorkbook.js",
+    "seed:module2": "node scripts/seedModule2.js",
+    "convert:kml": "node scripts/convertKml.js",
+    "seed:module3": "node scripts/seedModule3.js",
+    "seed:module4": "node scripts/seedModule4.js",
+    "seed:module5": "node scripts/seedModule5.js"
+  },
+  "dependencies": {
+    "@tmcw/togeojson": "^7.1.4",
+    "@xmldom/xmldom": "^0.9.12",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.18.0",
+    "morgan": "^1.10.1",
+    "multer": "^2.5.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
